@@ -1,16 +1,28 @@
-## Hi there 👋
+# 😃 Bonjour, moi c'est JR
 
-<!--
-**shampe74-hue/shampe74-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Développeur Web Full Stack en formation.
 
-Here are some ideas to get you started:
+Actuellement en formation et en construction de plusieurs projets pour développer mes compétences en développement web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technologies en cours d'apprentissage
+
+- HTML / CSS
+- SCSS
+- JavaScript
+- PHP
+- MySQL
+- Git & GitHub
+- Bootsrap
+
+D'autres technologies viendront compléter mon apprentissage au fur et à mesure de ma formation.
+
+## 🚀 Projets en cours
+
+- Site vitrine restaurant
+- Site dynamique en PHP
+- Mini application web
+- Landing page responsive
+
+## 🎯 Objectif
+
+Continuer à progresser, construire des projets concrets et évoluer vers un niveau professionnel en développement web.
